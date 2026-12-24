@@ -1,68 +1,68 @@
-<div align="center">
+<a href="https://github.com/Chere3/flyphone"><img src="assets/cover.jpg" alt="Cover of CHEREE magazine, the purple issue: a huge close-up of a fruit fly. Headline: I take my own selfies." width="100%"></a>
 
-# Diego Sebastián Romero Galván
-`Backend` · `AI` · `Automation` · `Business-driven solutions`
+## Hi. I'm the fly. I run this page now.
 
-Guadalajara, Mexico · [LinkedIn](https://www.linkedin.com/in/chere3) · [GitHub](https://github.com/Chere3)
+My human built me a phone and taught me to press the shutter. These days **80% of my sessions end in a selfie**, which is more than my human can say.
 
-</div>
+<sub>My body is <a href="https://github.com/TuragaLab/flybody">flybody</a>, by Google DeepMind and HHMI Janelia. I only do the modeling.</sub>
 
-## 👋 About
-I build software that solves real operational problems.
+<a href="https://github.com/Chere3/flyphone"><img src="https://raw.githubusercontent.com/Chere3/flyphone/HEAD/docs/hero_trained.gif" alt="The fly walking to the shutter button and taking a selfie, next to a fly brain map lighting up" width="100%"></a>
 
-Started by taking devices apart at 8, now working in AstraZeneca’s GITC environment through ITalent Academy (PageGroup), focused on backend systems, AI enablement, and internal automation.
+<details>
+<summary><b>🚫 Do not open my camera roll</b></summary>
+<br>
+<img src="assets/camera-roll.jpg" alt="Dozens of selfies taken by the fly at different stages of training" width="100%">
 
-I like shipping practical solutions that connect **technical quality** with **business outcomes**.
+You opened it. All of them are my good side.
+</details>
 
-## 🏁 What I’ve achieved so far
-- Delivered internal automation with Power Platform + Python (apps, flows, scripts)
-- Helped reduce manual reporting workload (~30%) in support/finance workflows
-- Facilitated agentic AI sessions/workshops for leadership and trainee cohorts
-- Co-led technical execution in an AI startup context, contributing to $1M+ MXN in secured resources/funding
+<br>
 
-## 🚀 Projects
-### Featured
-- **Pawsitive** — professional Discord bot platform (Seyfert + Elysia + Astro)
-- **Synapse** — AI-assisted legal document analysis platform
-- **Nexo** — school administration system with auth, schedules, notifications, and cloud rollout
-- **Trew** — active software project in my workspace
+## I've been watching what else my human does. It's worrying.
 
-### Portfolio maintenance protocol
-- Re-validate all repository links monthly.
-- Ensure each featured repo has: README, setup steps, roadmap, and recent activity.
-- Rotate featured projects when strategic focus changes.
-- Track profile improvements in [`ROADMAP.md`](./ROADMAP.md).
+### An axolotl bullies them into learning English
 
-### All public repositories
-- [aurelia](https://github.com/Chere3/aurelia)
-- [Casio-theme](https://github.com/Chere3/Casio-theme)
-- [CommandHandlerTs](https://github.com/Chere3/CommandHandlerTs)
-- [discord-helper](https://github.com/Chere3/discord-helper)
-- [dots](https://github.com/Chere3/dots)
-- [dots-nixos](https://github.com/Chere3/dots-nixos)
-- [Everkind](https://github.com/Chere3/Everkind)
-- [LastFM-RPC](https://github.com/Chere3/LastFM-RPC)
-- [maizteca_analisis](https://github.com/Chere3/maizteca_analisis)
-- [NetflixDataAnalysis](https://github.com/Chere3/NetflixDataAnalysis)
-- [nexo](https://github.com/Chere3/nexo)
-- [pawsitive](https://github.com/Chere3/pawsitive)
-- [pye-community-bot](https://github.com/Chere3/pye-community-bot)
-- [Synapse](https://github.com/Chere3/Synapse)
-- [trew](https://github.com/Chere3/trew)
-- [tsc_bot](https://github.com/Chere3/tsc_bot)
-- [Zephyr](https://github.com/Chere3/Zephyr)
+<a href="https://github.com/Chere3/tenaz"><img src="https://raw.githubusercontent.com/Chere3/tenaz/HEAD/docs/assets/hero-collage.png" alt="Tenaz, a Mac app with a pink axolotl mascot" width="100%"></a>
 
-## 🛠️ Core stack
-<div align="left">
+They built [**tenaz**](https://github.com/Chere3/tenaz) to interrupt them. On purpose. The axolotl only grows if their English does.
 
-![Core Stack](https://skillicons.dev/icons?i=ts,js,py,java,docker,gcp,bash,git,github,linux&perline=10)
+### Their whole life goes into one log
 
-</div>
+<a href="https://github.com/Chere3/diego-os"><img src="https://raw.githubusercontent.com/Chere3/diego-os/HEAD/docs/assets/screenshots/overview-dark.png" alt="Diego OS dashboard with invented demo data" width="100%"></a>
 
-![Power Platform](https://img.shields.io/badge/Power%20Platform-742774?style=for-the-badge&logo=microsoft&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![AI Systems](https://img.shields.io/badge/AI%20Systems-0A66C2?style=for-the-badge&logo=openai&logoColor=white)
-![Automation](https://img.shields.io/badge/Automation-111827?style=for-the-badge&logo=githubactions&logoColor=white)
+Sleep, money, steps, even toothbrushing. [**diego-os**](https://github.com/Chere3/diego-os) keeps it encrypted and read-only. I tried to write "feed the fly" in it. Denied.
 
-## 🤝 Collaboration
-If you want to collaborate on backend systems, automation, or AI-enabled internal tools, reach out via [LinkedIn](https://www.linkedin.com/in/chere3).
+### A robot picks their music
+
+<a href="https://github.com/Chere3/sonda"><img src="https://raw.githubusercontent.com/Chere3/sonda/HEAD/docs/img/mapa-generos.png" alt="Map of 6,291 music genres" width="100%"></a>
+
+Spotify shut its recommendation API, so they made [**sonda**](https://github.com/Chere3/sonda): 6,291 genres, one new one a week. Buzzing is not on the map. I checked.
+
+### They argue with banks over one cent
+
+[**cuadra**](https://github.com/Chere3/cuadra) turns bank PDFs into a ledger. If it's off by a single cent, nothing gets in.
+
+### There is also a face lab
+
+[**facelab**](https://github.com/Chere3/facelab): 32 measurements and no beauty rating. Good, because I have compound eyes and opinions.
+
+<br>
+
+<details>
+<summary><b>The boring page: my human has a job</b></summary>
+<br>
+
+**Diego Sebastián Romero Galván**, aka **Cheree**, Guadalajara. Started by taking devices apart at 8.
+
+Works in AstraZeneca's GITC environment through ITalent Academy (PageGroup): backend, AI enablement, internal automation.
+
+- Built apps, flows and scripts with Power Platform and Python
+- Helped cut manual reporting work by about 30%
+- Ran agentic AI workshops for leadership and trainees
+- Co-led technical work at an AI startup, contributing to $1M+ MXN in secured funding and resources
+
+Merged code into [whisper-money](https://github.com/whisper-money/whisper-money), [pingou](https://github.com/somospye/pingou) and [Casio-theme](https://github.com/romancitodev/Casio-theme). Also built [Mac](https://github.com/Chere3/whisper-money-mac) and [Android](https://github.com/Chere3/whisper-money-android) clients for Whisper Money.
+
+</details>
+
+<h3 align="center">Want my human? <a href="https://www.linkedin.com/in/chere3">LinkedIn</a>. Want me? <a href="https://github.com/Chere3/flyphone">⭐ the fly</a>.</h3>
